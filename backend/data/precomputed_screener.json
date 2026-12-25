@@ -1,7 +1,7 @@
 [
   {
     "symbol": "INDUSINDBK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1015.2,
     "day_change_pct": 2.2,
     "bem_score": 70.5,
@@ -34,7 +34,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.53,
+      "volume_ratio": 1.52,
       "delivery_pct": null,
       "key_resistance": 1015.45,
       "resistance_type": "50-Day High",
@@ -43,7 +43,7 @@
   },
   {
     "symbol": "DIVISLAB",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 12929.0,
     "day_change_pct": 0.33,
     "bem_score": 56.5,
@@ -76,7 +76,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.73,
+      "volume_ratio": 0.72,
       "delivery_pct": null,
       "key_resistance": 13040.0,
       "resistance_type": "20-Day Swing High",
@@ -85,7 +85,7 @@
   },
   {
     "symbol": "BEL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 412.4,
     "day_change_pct": -2.72,
     "bem_score": 52.5,
@@ -118,7 +118,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.45,
+      "volume_ratio": 1.44,
       "delivery_pct": null,
       "key_resistance": 430.85,
       "resistance_type": "20-Day Swing High",
@@ -127,7 +127,7 @@
   },
   {
     "symbol": "CIPLA",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1536.6,
     "day_change_pct": -1.78,
     "bem_score": 52.5,
@@ -160,7 +160,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.94,
+      "volume_ratio": 0.93,
       "delivery_pct": null,
       "key_resistance": 1594.9,
       "resistance_type": "20-Day Swing High",
@@ -169,7 +169,7 @@
   },
   {
     "symbol": "HAL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 5678.0,
     "day_change_pct": -0.86,
     "bem_score": 52.5,
@@ -202,7 +202,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.54,
+      "volume_ratio": 0.53,
       "delivery_pct": null,
       "key_resistance": 5965.0,
       "resistance_type": "20-Day Swing High",
@@ -211,7 +211,7 @@
   },
   {
     "symbol": "APOLLOHOSP",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 9457.5,
     "day_change_pct": -0.28,
     "bem_score": 49.5,
@@ -227,7 +227,7 @@
     "chase_alert_severity": "NONE",
     "chase_alert_reason": null,
     "potential_level": "Low",
-    "potential_probability_pct": 43,
+    "potential_probability_pct": 35,
     "preferred_buy_min": 9386.67,
     "preferred_buy_max": 9505.86,
     "breakout_entry": 9739.44,
@@ -244,7 +244,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.8,
+      "volume_ratio": 0.78,
       "delivery_pct": null,
       "key_resistance": 9720.0,
       "resistance_type": "20-Day Swing High",
@@ -253,7 +253,7 @@
   },
   {
     "symbol": "GRASIM",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 3123.4,
     "day_change_pct": 0.66,
     "bem_score": 48.5,
@@ -286,7 +286,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.21,
+      "volume_ratio": 1.19,
       "delivery_pct": null,
       "key_resistance": 3239.0,
       "resistance_type": "20-Day Swing High",
@@ -295,7 +295,7 @@
   },
   {
     "symbol": "BHEL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 451.6,
     "day_change_pct": -0.2,
     "bem_score": 48.5,
@@ -328,7 +328,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.96,
+      "volume_ratio": 0.95,
       "delivery_pct": null,
       "key_resistance": 459.9,
       "resistance_type": "20-Day Swing High",
@@ -337,7 +337,7 @@
   },
   {
     "symbol": "SUNPHARMA",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2130.5,
     "day_change_pct": -1.09,
     "bem_score": 48.5,
@@ -370,7 +370,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.43,
+      "volume_ratio": 0.42,
       "delivery_pct": null,
       "key_resistance": 2182.2,
       "resistance_type": "20-Day Swing High",
@@ -379,7 +379,7 @@
   },
   {
     "symbol": "IOC",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 146.69,
     "day_change_pct": 0.38,
     "bem_score": 46.5,
@@ -421,7 +421,7 @@
   },
   {
     "symbol": "BSE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 4251.0,
     "day_change_pct": -1.42,
     "bem_score": 45.5,
@@ -463,7 +463,7 @@
   },
   {
     "symbol": "COFORGE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2180.0,
     "day_change_pct": -4.72,
     "bem_score": 44.5,
@@ -505,7 +505,7 @@
   },
   {
     "symbol": "EICHERMOT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 8335.0,
     "day_change_pct": -0.82,
     "bem_score": 44.5,
@@ -538,7 +538,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.41,
+      "volume_ratio": 0.4,
       "delivery_pct": null,
       "key_resistance": 8530.0,
       "resistance_type": "20-Day Swing High",
@@ -547,7 +547,7 @@
   },
   {
     "symbol": "BHARTIARTL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1940.0,
     "day_change_pct": -2.51,
     "bem_score": 43.5,
@@ -580,7 +580,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.05,
+      "volume_ratio": 1.03,
       "delivery_pct": null,
       "key_resistance": 2146.3,
       "resistance_type": "20-Day Swing High",
@@ -589,7 +589,7 @@
   },
   {
     "symbol": "LT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 4220.0,
     "day_change_pct": -1.53,
     "bem_score": 43.5,
@@ -622,7 +622,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.6,
+      "volume_ratio": 0.58,
       "delivery_pct": null,
       "key_resistance": 4363.7,
       "resistance_type": "20-Day Swing High",
@@ -631,7 +631,7 @@
   },
   {
     "symbol": "MCX",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 3940.0,
     "day_change_pct": -1.38,
     "bem_score": 42.5,
@@ -664,7 +664,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.37,
+      "volume_ratio": 0.36,
       "delivery_pct": null,
       "key_resistance": 4178.9,
       "resistance_type": "20-Day Swing High",
@@ -673,7 +673,7 @@
   },
   {
     "symbol": "TITAN",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 4776.0,
     "day_change_pct": -1.42,
     "bem_score": 42.5,
@@ -706,7 +706,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.33,
+      "volume_ratio": 0.31,
       "delivery_pct": null,
       "key_resistance": 4929.9,
       "resistance_type": "20-Day Swing High",
@@ -715,7 +715,7 @@
   },
   {
     "symbol": "RVNL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 183.5,
     "day_change_pct": -0.32,
     "bem_score": 41.5,
@@ -757,7 +757,7 @@
   },
   {
     "symbol": "KPITTECH",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 548.0,
     "day_change_pct": -0.87,
     "bem_score": 41.5,
@@ -799,7 +799,7 @@
   },
   {
     "symbol": "KAYNES",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2709.0,
     "day_change_pct": 0.56,
     "bem_score": 40.5,
@@ -841,7 +841,7 @@
   },
   {
     "symbol": "NESTLEIND",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1281.5,
     "day_change_pct": -0.97,
     "bem_score": 40.5,
@@ -874,7 +874,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.07,
+      "volume_ratio": 1.04,
       "delivery_pct": null,
       "key_resistance": 1365.0,
       "resistance_type": "20-Day Swing High",
@@ -883,7 +883,7 @@
   },
   {
     "symbol": "ICICIBANK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1630.0,
     "day_change_pct": -0.13,
     "bem_score": 40.5,
@@ -916,7 +916,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.69,
       "delivery_pct": null,
       "key_resistance": 1685.1,
       "resistance_type": "20-Day Swing High",
@@ -925,7 +925,7 @@
   },
   {
     "symbol": "KOTAKBANK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 510.0,
     "day_change_pct": -0.12,
     "bem_score": 40.5,
@@ -958,7 +958,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.6,
+      "volume_ratio": 0.58,
       "delivery_pct": null,
       "key_resistance": 537.05,
       "resistance_type": "20-Day Swing High",
@@ -967,7 +967,7 @@
   },
   {
     "symbol": "TECHM",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 890.7,
     "day_change_pct": -3.61,
     "bem_score": 39.5,
@@ -1000,7 +1000,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.81,
+      "volume_ratio": 0.8,
       "delivery_pct": null,
       "key_resistance": 978.9,
       "resistance_type": "20-Day Swing High",
@@ -1009,7 +1009,7 @@
   },
   {
     "symbol": "CHOLAFIN",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1743.1,
     "day_change_pct": 0.52,
     "bem_score": 39.5,
@@ -1051,7 +1051,7 @@
   },
   {
     "symbol": "MUTHOOTFIN",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2472.0,
     "day_change_pct": 0.91,
     "bem_score": 39.5,
@@ -1093,7 +1093,7 @@
   },
   {
     "symbol": "POWERGRID",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 267.8,
     "day_change_pct": -0.15,
     "bem_score": 39.5,
@@ -1126,7 +1126,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.51,
+      "volume_ratio": 0.49,
       "delivery_pct": null,
       "key_resistance": 283.0,
       "resistance_type": "20-Day Swing High",
@@ -1135,7 +1135,7 @@
   },
   {
     "symbol": "JSWSTEEL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1309.4,
     "day_change_pct": 0.17,
     "bem_score": 39.5,
@@ -1168,7 +1168,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.56,
+      "volume_ratio": 0.54,
       "delivery_pct": null,
       "key_resistance": 1360.6,
       "resistance_type": "20-Day Swing High",
@@ -1177,7 +1177,7 @@
   },
   {
     "symbol": "DRREDDY",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1329.5,
     "day_change_pct": -1.15,
     "bem_score": 38.5,
@@ -1219,7 +1219,7 @@
   },
   {
     "symbol": "ITC",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 296.5,
     "day_change_pct": -2.44,
     "bem_score": 38.5,
@@ -1252,7 +1252,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 1.0,
+      "volume_ratio": 0.98,
       "delivery_pct": null,
       "key_resistance": 311.2,
       "resistance_type": "20-Day Swing High",
@@ -1261,7 +1261,7 @@
   },
   {
     "symbol": "APARINDS",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 14960.0,
     "day_change_pct": -1.59,
     "bem_score": 37.5,
@@ -1294,7 +1294,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.43,
+      "volume_ratio": 0.42,
       "delivery_pct": null,
       "key_resistance": 16164.0,
       "resistance_type": "20-Day Swing High",
@@ -1303,7 +1303,7 @@
   },
   {
     "symbol": "TATACONSUM",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1140.0,
     "day_change_pct": -1.7,
     "bem_score": 37.5,
@@ -1336,7 +1336,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.34,
+      "volume_ratio": 0.33,
       "delivery_pct": null,
       "key_resistance": 1181.9,
       "resistance_type": "20-Day Swing High",
@@ -1345,7 +1345,7 @@
   },
   {
     "symbol": "NTPC",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 316.2,
     "day_change_pct": -1.0,
     "bem_score": 37.5,
@@ -1378,7 +1378,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.82,
       "delivery_pct": null,
       "key_resistance": 335.35,
       "resistance_type": "20-Day Swing High",
@@ -1387,7 +1387,7 @@
   },
   {
     "symbol": "HDFCBANK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 859.8,
     "day_change_pct": -0.6,
     "bem_score": 37.5,
@@ -1420,7 +1420,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.64,
+      "volume_ratio": 0.62,
       "delivery_pct": null,
       "key_resistance": 886.3,
       "resistance_type": "20-Day Swing High",
@@ -1429,7 +1429,7 @@
   },
   {
     "symbol": "AXISBANK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1393.3,
     "day_change_pct": -0.56,
     "bem_score": 37.5,
@@ -1462,7 +1462,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.74,
+      "volume_ratio": 0.72,
       "delivery_pct": null,
       "key_resistance": 1481.0,
       "resistance_type": "20-Day Swing High",
@@ -1471,7 +1471,7 @@
   },
   {
     "symbol": "HINDALCO",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 919.55,
     "day_change_pct": 0.2,
     "bem_score": 37.5,
@@ -1504,7 +1504,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.57,
+      "volume_ratio": 0.55,
       "delivery_pct": null,
       "key_resistance": 939.95,
       "resistance_type": "20-Day Swing High",
@@ -1513,7 +1513,7 @@
   },
   {
     "symbol": "ADANIPORTS",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1797.3,
     "day_change_pct": -1.46,
     "bem_score": 36.5,
@@ -1546,7 +1546,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.84,
+      "volume_ratio": 0.83,
       "delivery_pct": null,
       "key_resistance": 1945.3,
       "resistance_type": "20-Day Swing High",
@@ -1555,7 +1555,7 @@
   },
   {
     "symbol": "BAJFINANCE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1075.0,
     "day_change_pct": -1.1,
     "bem_score": 36.5,
@@ -1588,7 +1588,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.52,
+      "volume_ratio": 0.51,
       "delivery_pct": null,
       "key_resistance": 1125.35,
       "resistance_type": "20-Day Swing High",
@@ -1597,7 +1597,7 @@
   },
   {
     "symbol": "TRENT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 3211.0,
     "day_change_pct": 0.23,
     "bem_score": 35.5,
@@ -1630,7 +1630,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.47,
+      "volume_ratio": 0.46,
       "delivery_pct": null,
       "key_resistance": 3465.0,
       "resistance_type": "20-Day Swing High",
@@ -1639,7 +1639,7 @@
   },
   {
     "symbol": "MAZDOCK",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1873.3,
     "day_change_pct": -1.2,
     "bem_score": 35.5,
@@ -1681,7 +1681,7 @@
   },
   {
     "symbol": "SBIN",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1092.0,
     "day_change_pct": 0.02,
     "bem_score": 35.5,
@@ -1714,7 +1714,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.6,
       "delivery_pct": null,
       "key_resistance": 1164.5,
       "resistance_type": "20-Day Swing High",
@@ -1723,7 +1723,7 @@
   },
   {
     "symbol": "DIXON",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 12384.0,
     "day_change_pct": -0.29,
     "bem_score": 34.5,
@@ -1765,7 +1765,7 @@
   },
   {
     "symbol": "SUZLON",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 31.0,
     "day_change_pct": -0.96,
     "bem_score": 34.5,
@@ -1798,7 +1798,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.9,
+      "volume_ratio": 0.89,
       "delivery_pct": null,
       "key_resistance": 37.15,
       "resistance_type": "20-Day Swing High",
@@ -1807,7 +1807,7 @@
   },
   {
     "symbol": "CDSL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1368.0,
     "day_change_pct": -0.86,
     "bem_score": 34.5,
@@ -1849,7 +1849,7 @@
   },
   {
     "symbol": "COCHINSHIP",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1065.0,
     "day_change_pct": -1.39,
     "bem_score": 34.5,
@@ -1891,7 +1891,7 @@
   },
   {
     "symbol": "MARUTI",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 13231.0,
     "day_change_pct": -1.63,
     "bem_score": 34.5,
@@ -1924,7 +1924,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.72,
+      "volume_ratio": 0.71,
       "delivery_pct": null,
       "key_resistance": 14165.0,
       "resistance_type": "20-Day Swing High",
@@ -1933,7 +1933,7 @@
   },
   {
     "symbol": "TDPOWERSYS",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 621.7,
     "day_change_pct": -2.12,
     "bem_score": 33.5,
@@ -1975,7 +1975,7 @@
   },
   {
     "symbol": "TCS",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2474.9,
     "day_change_pct": -1.0,
     "bem_score": 33.5,
@@ -2008,7 +2008,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.58,
       "delivery_pct": null,
       "key_resistance": 2743.0,
       "resistance_type": "20-Day Swing High",
@@ -2017,7 +2017,7 @@
   },
   {
     "symbol": "ASIANPAINT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2470.0,
     "day_change_pct": -1.79,
     "bem_score": 33.5,
@@ -2059,7 +2059,7 @@
   },
   {
     "symbol": "ULTRACEMCO",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 11797.0,
     "day_change_pct": -1.11,
     "bem_score": 33.5,
@@ -2092,7 +2092,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.7,
+      "volume_ratio": 0.68,
       "delivery_pct": null,
       "key_resistance": 12845.0,
       "resistance_type": "20-Day Swing High",
@@ -2101,7 +2101,7 @@
   },
   {
     "symbol": "HEROMOTOCO",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 5230.0,
     "day_change_pct": -0.38,
     "bem_score": 33.5,
@@ -2143,7 +2143,7 @@
   },
   {
     "symbol": "HDFCLIFE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 583.15,
     "day_change_pct": -0.71,
     "bem_score": 33.5,
@@ -2176,7 +2176,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.35,
+      "volume_ratio": 0.33,
       "delivery_pct": null,
       "key_resistance": 616.7,
       "resistance_type": "20-Day Swing High",
@@ -2185,7 +2185,7 @@
   },
   {
     "symbol": "IREDA",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 115.05,
     "day_change_pct": -1.45,
     "bem_score": 32.5,
@@ -2227,7 +2227,7 @@
   },
   {
     "symbol": "INFY",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1083.5,
     "day_change_pct": -2.03,
     "bem_score": 32.5,
@@ -2260,7 +2260,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.56,
       "delivery_pct": null,
       "key_resistance": 1261.5,
       "resistance_type": "20-Day Swing High",
@@ -2269,7 +2269,7 @@
   },
   {
     "symbol": "HCLTECH",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1394.0,
     "day_change_pct": -2.18,
     "bem_score": 32.5,
@@ -2302,7 +2302,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.45,
+      "volume_ratio": 0.44,
       "delivery_pct": null,
       "key_resistance": 1604.8,
       "resistance_type": "20-Day Swing High",
@@ -2311,7 +2311,7 @@
   },
   {
     "symbol": "WIPRO",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 182.13,
     "day_change_pct": -2.64,
     "bem_score": 32.5,
@@ -2344,7 +2344,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.54,
+      "volume_ratio": 0.53,
       "delivery_pct": null,
       "key_resistance": 205.17,
       "resistance_type": "20-Day Swing High",
@@ -2353,7 +2353,7 @@
   },
   {
     "symbol": "BAJAJ-AUTO",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 10385.0,
     "day_change_pct": 0.34,
     "bem_score": 32.5,
@@ -2395,7 +2395,7 @@
   },
   {
     "symbol": "RELIANCE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1228.8,
     "day_change_pct": -0.5,
     "bem_score": 32.5,
@@ -2428,7 +2428,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.59,
+      "volume_ratio": 0.58,
       "delivery_pct": null,
       "key_resistance": 1401.7,
       "resistance_type": "20-Day Swing High",
@@ -2437,7 +2437,7 @@
   },
   {
     "symbol": "PERSISTENT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 6035.0,
     "day_change_pct": -3.13,
     "bem_score": 31.5,
@@ -2470,7 +2470,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.71,
+      "volume_ratio": 0.7,
       "delivery_pct": null,
       "key_resistance": 6505.0,
       "resistance_type": "20-Day Swing High",
@@ -2479,7 +2479,7 @@
   },
   {
     "symbol": "COALINDIA",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 383.0,
     "day_change_pct": 0.16,
     "bem_score": 31.5,
@@ -2512,7 +2512,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.53,
+      "volume_ratio": 0.52,
       "delivery_pct": null,
       "key_resistance": 397.3,
       "resistance_type": "20-Day Swing High",
@@ -2521,7 +2521,7 @@
   },
   {
     "symbol": "TATACHEM",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 638.2,
     "day_change_pct": -1.16,
     "bem_score": 30.5,
@@ -2563,7 +2563,7 @@
   },
   {
     "symbol": "BPCL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 291.8,
     "day_change_pct": -0.6,
     "bem_score": 30.5,
@@ -2596,7 +2596,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.68,
+      "volume_ratio": 0.67,
       "delivery_pct": null,
       "key_resistance": 312.5,
       "resistance_type": "20-Day Swing High",
@@ -2605,7 +2605,7 @@
   },
   {
     "symbol": "SBILIFE",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 1739.5,
     "day_change_pct": -0.25,
     "bem_score": 30.5,
@@ -2638,7 +2638,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.53,
+      "volume_ratio": 0.51,
       "delivery_pct": null,
       "key_resistance": 1915.5,
       "resistance_type": "20-Day Swing High",
@@ -2647,7 +2647,7 @@
   },
   {
     "symbol": "ONGC",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 216.54,
     "day_change_pct": -0.62,
     "bem_score": 30.5,
@@ -2680,7 +2680,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.62,
+      "volume_ratio": 0.59,
       "delivery_pct": null,
       "key_resistance": 226.2,
       "resistance_type": "20-Day Swing High",
@@ -2689,7 +2689,7 @@
   },
   {
     "symbol": "POLYCAB",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 7085.0,
     "day_change_pct": -0.84,
     "bem_score": 29.5,
@@ -2731,7 +2731,7 @@
   },
   {
     "symbol": "ADANIENT",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 2286.8,
     "day_change_pct": 1.19,
     "bem_score": 29.5,
@@ -2773,7 +2773,7 @@
   },
   {
     "symbol": "BRITANNIA",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 4691.6,
     "day_change_pct": -1.13,
     "bem_score": 29.5,
@@ -2806,7 +2806,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.37,
+      "volume_ratio": 0.36,
       "delivery_pct": null,
       "key_resistance": 5213.4,
       "resistance_type": "20-Day Swing High",
@@ -2815,7 +2815,7 @@
   },
   {
     "symbol": "SHRIRAMFIN",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 872.3,
     "day_change_pct": -0.23,
     "bem_score": 29.5,
@@ -2857,7 +2857,7 @@
   },
   {
     "symbol": "TATASTEEL",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "close_price": 158.41,
     "day_change_pct": -0.57,
     "bem_score": 29.5,
@@ -2890,7 +2890,7 @@
       "notes": [
         "Delivery data N/A; confidence downgraded to Medium."
       ],
-      "volume_ratio": 0.58,
+      "volume_ratio": 0.56,
       "delivery_pct": null,
       "key_resistance": 166.6,
       "resistance_type": "20-Day Swing High",
